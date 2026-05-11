@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Расписание - Студент</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f3f4f6; margin:0; }
+    .header { background:white; padding:15px 30px; display:flex; justify-content:space-between; box-shadow:0 2px 10px rgba(0,0,0,0.1); }
+    .card { background:white; margin:20px; padding:25px; border-radius:16px; box-shadow:0 5px 15px rgba(0,0,0,0.1); }
+    .day-card { background:#eff6ff; padding:15px; border-radius:12px; margin-bottom:12px; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1 style="color:#2563eb;">КАМПУС — Расписание</h1>
+    <a href="/student/dashboard">← Назад в кабинет</a>
+  </div>
+
+  <div class="card">
+    <h2>Неделя с 04.02.2019 по 09.02.2019</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px;">
+      <div class="day-card"><strong>Пн 04.02</strong><br>1. Информатика — выполнить ПР10<br>2. МДК 01.01 — с.18 №3</div>
+      <div class="day-card"><strong>Вт 05.02</strong><br>1. Информатика — с.20 №15<br>2. Информатика — упр.45</div>
+      <div class="day-card"><strong>Ср 06.02</strong><br>1. Основы алгоритмизации — §9, упр.7</div>
+      <div class="day-card"><strong>Чт 07.02</strong><br>1. Основы алгоритмизации — с.35 упр.75</div>
+    </div>
+  </div>
+</body>
+</html>

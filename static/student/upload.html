@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сдать работу</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f3f4f6; display:flex; justify-content:center; align-items:center; min-height:100vh; margin:0; }
+    .card { background:white; padding:40px; border-radius:20px; box-shadow:0 10px 30px rgba(0,0,0,0.1); width:100%; max-width:520px; }
+    input, textarea, select { width:100%; padding:12px; margin:10px 0; border:1px solid #ccc; border-radius:8px; }
+    button { padding:14px; width:100%; background:#2563eb; color:white; border:none; border-radius:8px; font-size:16px; margin-top:10px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Сдать работу</h2>
+    <p><strong>МДК 01.01 — Создать чётам и оформить чётам</strong></p>
+
+    <label>Выберите файл для сдачи</label>
+    <input type="file" id="fileInput">
+
+    <label>Комментарий к работе (необязательно)</label>
+    <textarea id="comment" rows="5" placeholder="Напишите комментарий..."></textarea>
+
+    <button onclick="submitWork()">Сдать работу</button>
+  </div>
+
+  <script>
+    function submitWork() {
+      const file = document.getElementById('fileInput').files[0];
+      if (!file) {
+        alert("Пожалуйста, выберите файл!");
+        return;
+      }
+      alert("✅ Работа успешно сдана!\nФайл: " + file.name);
+      window.location.href = "/student/assignments";
+    }
+  </script>
+</body>
+</html>

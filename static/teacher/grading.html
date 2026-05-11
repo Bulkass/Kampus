@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проверка работы</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f3f4f6; display:flex; justify-content:center; align-items:center; min-height:100vh; margin:0; }
+    .card { background:white; padding:40px; border-radius:20px; box-shadow:0 10px 30px rgba(0,0,0,0.1); width:100%; max-width:500px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Проверка работы</h2>
+    <p><strong>Студент:</strong> Курдин Р.А.</p>
+    <textarea placeholder="Комментарий..." rows="6" style="width:100%; margin:15px 0;"></textarea>
+    <select style="width:100%; padding:10px;">
+      <option>5</option>
+      <option>4</option>
+      <option>3</option>
+    </select>
+    <button onclick="saveGrade()" style="background:#2563eb;color:white;border:none;padding:14px;width:100%;margin-top:20px;">Сохранить оценку</button>
+  </div>
+  <script>
+    function saveGrade() {
+      alert("Оценка сохранена!");
+      window.location.href = "/teacher/submissions";
+    }
+  </script>
+</body>
+</html>
